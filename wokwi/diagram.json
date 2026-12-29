@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Arda Öztürk",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-relay-module", "id": "r1", "top": -60, "left": 220, "attrs": { "transistor": "pnp" } },
+    { "type": "wokwi-relay-module", "id": "r2", "top": 30, "left": 220, "attrs": { "transistor": "pnp" } },
+    { "type": "wokwi-relay-module", "id": "r3", "top": 120, "left": 220, "attrs": { "transistor": "pnp" } },
+    { "type": "wokwi-relay-module", "id": "r4", "top": 210, "left": 220, "attrs": { "transistor": "pnp" } }
+  ],
+  "connections": [
+    ["esp:TX", "$serialMonitor:RX", "", []],
+    ["esp:RX", "$serialMonitor:TX", "", []],
+    ["r1:VCC", "esp:5V", "red", []],
+    ["r1:GND", "esp:GND.2", "black", []],
+    ["r1:IN", "esp:16", "green", []],
+    ["r2:VCC", "esp:5V", "red", []],
+    ["r2:GND", "esp:GND.2", "black", []],
+    ["r2:IN", "esp:17", "green", []],
+    ["r3:VCC", "esp:5V", "red", []],
+    ["r3:GND", "esp:GND.2", "black", []],
+    ["r3:IN", "esp:18", "green", []],
+    ["r4:VCC", "esp:5V", "red", []],
+    ["r4:GND", "esp:GND.2", "black", []],
+    ["r4:IN", "esp:19", "green", []]
+  ],
+  "dependencies": {}
+}
